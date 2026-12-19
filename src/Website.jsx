@@ -367,6 +367,7 @@ export default function Website({ onLogin }) {
         .faq-link:hover { color:${GREEN_BRIGHT} !important; }
         @media(max-width:768px){
           .nav-links-wrap{display:none!important}
+          .nav-inner{padding:0 16px!important;gap:12px!important}
           .hero-h1{font-size:clamp(36px,10vw,60px)!important;letter-spacing:-2px!important;margin-bottom:14px!important}
           .hero-kicker{margin-bottom:14px!important}
           .hero-cols{flex-direction:column!important;gap:14px!important;margin-bottom:16px!important}
@@ -402,8 +403,8 @@ export default function Website({ onLogin }) {
 
       {/* ── NAV ── */}
       <nav style={s.nav}>
-        <div style={s.navInner}>
-          <VeriyoLogoSVG height={34} darkText={false} />
+        <div style={s.navInner} className="nav-inner">
+          <div style={{ flexShrink: 0, display: "flex" }}><VeriyoLogoSVG height={34} darkText={false} /></div>
           <div style={s.navLinks} className="nav-links-wrap">
             {["#products", "#why", "#sectors", "#faq", "/blog/", "#demo"].map((href, i) => (
               <a key={i} href={href} style={s.navLink} className="nav-link">
