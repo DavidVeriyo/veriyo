@@ -1346,7 +1346,7 @@ const s = {
   productNum: {
     fontSize: 56,
     fontWeight: 900,
-    color: "rgba(45,158,95,0.2)",
+    color: "rgba(61,189,116,0.6)",
     letterSpacing: "-3px",
     lineHeight: 1,
     marginBottom: 16,
@@ -1449,7 +1449,7 @@ const s = {
   howStepN: {
     fontSize: 52,
     fontWeight: 900,
-    color: "rgba(255,255,255,0.05)",
+    color: "rgba(61,189,116,0.6)",
     lineHeight: 1,
     marginBottom: 28,
     letterSpacing: "-2px",
