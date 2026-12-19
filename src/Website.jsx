@@ -291,6 +291,9 @@ export default function Website({ onLogin, onPassport }) {
       sections.forEach((section, i) => {
         // Last section doesn't need pinning — it scrolls away naturally
         if (i === sections.length - 1) return;
+        // Sections taller than the screen (common on phones) can't be pinned
+        // at the top without hiding their lower content — let them scroll normally.
+        if (window.innerWidth <= 768 || section.offsetHeight > window.innerHeight) return;
         ScrollTrigger.create({
           trigger: section,
           start: "top top",
