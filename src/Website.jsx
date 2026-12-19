@@ -364,6 +364,7 @@ export default function Website({ onLogin, onPassport }) {
         .faq-link:hover { color:${GREEN_BRIGHT} !important; }
         @media(max-width:768px){
           .nav-links-wrap{display:none!important}
+          .nav-passport-btn{display:none!important}
           .hero-h1{font-size:clamp(36px,10vw,60px)!important;letter-spacing:-2px!important;margin-bottom:14px!important}
           .hero-kicker{margin-bottom:14px!important}
           .hero-cols{flex-direction:column!important;gap:14px!important;margin-bottom:16px!important}
@@ -409,7 +410,7 @@ export default function Website({ onLogin, onPassport }) {
             ))}
           </div>
           <div style={s.navActions}>
-            <button onClick={onPassport} style={{ ...s.loginBtn, color: "#34c274", borderColor: "rgba(52,194,116,0.4)" }}>Worker Passport</button>
+            <button onClick={onPassport} className="nav-passport-btn" style={{ ...s.loginBtn, color: "#34c274", borderColor: "rgba(52,194,116,0.4)" }}>Worker Passport</button>
             <button onClick={onLogin} style={s.loginBtn}>Log in</button>
             <a href="#demo" style={s.demoNavBtn}>Request Demo</a>
           </div>
@@ -999,8 +1000,10 @@ const s = {
     fontWeight: 500,
     cursor: "pointer",
     fontFamily: "inherit",
+    whiteSpace: "nowrap",
   },
   demoNavBtn: {
+    whiteSpace: "nowrap",
     background: GREEN,
     color: "#fff",
     borderRadius: 7,
